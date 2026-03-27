@@ -119,7 +119,7 @@ Together they argue that water stress is not a developing world problem. It is a
 
 ## Author
 
-**Mashanda Marcuzee**
+**Marcus Mashanda**
 Mechanical Engineering — Trinity College
 Graduate Studies in Business Analytics — Bentley University
 Co-founder, Zi-Farm (2020) — Food security initiative, Zimbabwe
